@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Point 43 — Resumo Executivo Ago/2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    color: #1a1a1a;
+    background: #fff;
+    padding: 18mm 18mm 14mm 18mm;
+  }
+
+  /* HEADER */
+  .page-title { font-size: 26px; font-weight: 700; line-height: 1.1; }
+  .page-sub   { font-size: 10px; color: #888; margin-top: 3px; }
+  .divider    { height: 3px; background: #F5C518; margin: 8px 0 10px; }
+
+  /* LAYOUT */
+  .row   { display: flex; gap: 10px; margin-bottom: 10px; }
+  .col   { flex: 1; }
+
+  /* SECTION HEADER */
+  .sec-hdr {
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 8.5px;
+    font-weight: 700;
+    padding: 4px 6px;
+    letter-spacing: 0.04em;
+    margin-bottom: 0;
+  }
+
+  /* KPI GRID */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #eee;
+    border-top: none;
+  }
+  .kpi-cell {
+    padding: 5px 7px;
+    border-bottom: 1px solid #eee;
+    border-right: 1px solid #eee;
+  }
+  .kpi-cell:nth-child(even) { border-right: none; }
+  .kpi-label { font-size: 7.5px; color: #888; }
+  .kpi-val   { font-size: 14px; font-weight: 700; line-height: 1.2; }
+  .red  { color: #C62828; }
+  .blue { color: #1565C0; }
+  .green{ color: #2E7D32; }
+  .black{ color: #1a1a1a; }
+  .gray { color: #666; }
+
+  /* TABLES */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8px;
+  }
+  thead tr { background: #f5f5f5; }
+  th { padding: 3px 5px; text-align: left; font-weight: 700; font-size: 7.5px; }
+  td { padding: 3px 5px; border-bottom: 1px solid #eee; }
+  tr:last-child td { border-bottom: none; }
+  .highlight-row td { background: #E3F2FD; }
+  .total-row td { background: #eee; font-weight: 700; }
+
+  /* ALERTA */
+  .alert-box {
+    background: #FFF8E1;
+    border-left: 3px solid #F5C518;
+    padding: 4px 7px;
+    font-size: 7.5px;
+    margin-top: 4px;
+    line-height: 1.5;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 7px;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 8px;
+    margin-right: 3px;
+  }
+  .badge-red   { background:#FFEBEE; color:#C62828; }
+  .badge-green { background:#E8F5E9; color:#2E7D32; }
+  .badge-blue  { background:#E3F2FD; color:#1565C0; }
+  .badge-gray   { background:#F5F5F5; color:#555; }
+  .badge-yellow { background:#FFF8E1; color:#E65100; }
+
+  /* NOTA */
+  .nota { font-size: 7px; color: #aaa; font-style: italic; padding: 3px 0 0 0; }
+
+  /* ACAO BLOCOS */
+  .acao-bloco { margin-bottom: 6px; }
+  .acao-hdr {
+    font-size: 7.5px;
+    font-weight: 700;
+    padding: 3px 6px;
+    background: #f5f5f5;
+  }
+  .acao-hdr.red-border  { border-left: 3px solid #C62828; color: #C62828; }
+  .acao-hdr.blue-border { border-left: 3px solid #1565C0; color: #1565C0; }
+  .acao-hdr.green-border{ border-left: 3px solid #2E7D32; color: #2E7D32; }
+  .acao-item { font-size: 7.5px; padding: 2px 6px 2px 14px; border-left: 3px solid #eee; line-height: 1.4; }
+
+  /* FOOTER */
+  .footer {
+    margin-top: 8px;
+    border-top: 1px solid #ccc;
+    padding-top: 4px;
+    font-size: 6.5px;
+    color: #aaa;
+    text-align: center;
+  }
+
+  /* PRINT */
+  @media print {
+    body { padding: 12mm 15mm 10mm 15mm; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="page-title">Point 43 — Resumo Executivo</div>
+<div class="page-sub">Reunião de Sócios &nbsp;|&nbsp; Outubro 2026 &nbsp;|&nbsp; Diagnóstico Financeiro e Operacional Jan–Set/2026 &nbsp;|&nbsp; <b>Fechamento real setembro: 01/10/2026</b></div>
+<div class="divider"></div>
+
+
+<!-- LINHA 1: SITUACAO ATUAL + RESULTADO MENSAL -->
+<div class="row">
+  <!-- Situacao Atual -->
+  <div class="col">
+    <div class="sec-hdr">FECHAMENTO REAL — SETEMBRO/2026 ✅</div>
+    <div class="kpi-grid">
+      <div class="kpi-cell">
+        <div class="kpi-label">Alunos ativos (30/09)</div>
+        <div class="kpi-val black">274 <span style="font-size:9px;color:#388E3C;">+5 vs ago</span></div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Receita setembro (recebido)</div>
+        <div class="kpi-val green">R$ 83.690</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Cancelamentos reais setembro</div>
+        <div class="kpi-val green">32 alunos <span style="font-size:8px;">↓ vs 56 ago</span></div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Custo setembro (pago)</div>
+        <div class="kpi-val black">R$ 83.326</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Ticket médio <span style="font-size:7px;color:#888;">confirmado set/26</span></div>
+        <div class="kpi-val blue">R$ 204</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Resultado setembro (real)</div>
+        <div class="kpi-val green">+R$ 364 ✅</div>
+      </div>
+      <div class="kpi-cell" style="border-bottom:none;">
+        <div class="kpi-label">Wellhub set/26 ⚠️ restrição 18-19h</div>
+        <div class="kpi-val red">R$ 14.470 <span style="font-size:8px;">↓ R$4.888 vs ago</span></div>
+      </div>
+      <div class="kpi-cell" style="border-bottom:none;">
+        <div class="kpi-label">Ativos não contabilizados (Wellhub)</div>
+        <div class="kpi-val gray">130</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resultado Mensal -->
+  <div class="col">
+    <div class="sec-hdr">HISTÓRICO JAN–SET/2026</div>
+    <table>
+      <thead>
+        <tr><th>Mês</th><th>Receita</th><th>Custo</th><th>Resultado</th><th>Alunos</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Janeiro</td><td>R$ 63.715</td><td>R$ 67.549</td><td class="red">−R$ 3.834</td><td>250</td></tr>
+        <tr><td>Fevereiro</td><td>R$ 72.336</td><td>R$ 55.390*</td><td class="gray">−R$ 4.000*</td><td>264</td></tr>
+        <tr><td>Março</td><td>R$ 82.290</td><td>R$ 56.595*</td><td class="gray">−R$ 4.000*</td><td>281</td></tr>
+        <tr><td>Abril</td><td>R$ 81.640</td><td>R$ 62.069*</td><td class="gray">−R$ 4.000*</td><td>273</td></tr>
+        <tr><td>Maio</td><td>R$ 79.664</td><td>R$ 77.820</td><td class="gray">+R$ 1.844</td><td>259</td></tr>
+        <tr><td>Junho</td><td>R$ 79.805</td><td>R$ 84.154</td><td class="red">−R$ 4.349</td><td>238</td></tr>
+        <tr><td>Julho (fechado ✅)</td><td>R$ 75.367</td><td>R$ 78.599</td><td class="red">−R$ 3.232</td><td>238</td></tr>
+        <tr><td>Agosto (fechado ✅)</td><td>R$ 76.143</td><td>R$ 80.083</td><td class="red">−R$ 3.939</td><td>269</td></tr>
+        <tr style="background:#E8F5E9;font-weight:700;"><td>Setembro (fechado ✅)</td><td>R$ 83.690</td><td>R$ 83.326</td><td class="green">+R$ 364 ✅</td><td>274</td></tr>
+      </tbody>
+    </table>
+    <div class="nota">* Meses com pró-labore diferido. Real normalizado: ~−R$ 4.000/mês em todos os meses</div>
+
+    <div style="margin-top:6px;">
+      <div class="sec-hdr">SETEMBRO — FECHAMENTO REAL ✅</div>
+      <table>
+        <tbody>
+          <tr><td>Receita setembro (recebido)</td><td><b>R$ 83.690</b></td><td><span class="badge badge-green">inclui Wellhub ago R$19.359</span></td></tr>
+          <tr><td>Wellhub ago pago em set · Wellhub set cai out</td><td>R$ 19.359 · <b>R$ 14.470</b></td><td><span class="badge badge-blue">R$14.470 entra ~15/10</span></td></tr>
+          <tr><td>Custo real (vl_pago)</td><td>R$ 83.326</td><td></td></tr>
+          <tr style="background:#E8F5E9;font-weight:700;"><td>Resultado real</td><td class="green">+R$ 364 ✅</td><td><span class="badge badge-green">breakeven atingido!</span></td></tr>
+          <tr><td>Cancelamentos reais</td><td><b>32 alunos</b></td><td><span class="badge badge-green">↓ 43% vs ago (56)</span></td></tr>
+          <tr><td>Alunos em 01/10</td><td><b>274</b></td><td><span class="badge badge-green">+5 vs fechamento ago</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- LINHA 2: CUSTOS + BREAKEVEN + LTV -->
+<div class="row">
+  <!-- Estrutura de Custos -->
+  <div class="col">
+    <div class="sec-hdr">ESTRUTURA DE CUSTOS (NORMALIZADO)</div>
+    <table>
+      <thead><tr><th>Categoria</th><th>Mensal</th></tr></thead>
+      <tbody>
+        <tr><td>Aluguel (V2 Management)</td><td>R$ 25.000</td></tr>
+        <tr><td>Pró-labore sócios (Gustavo + Mateus + Bene)</td><td>R$ 17.000</td></tr>
+        <tr><td>Folha funcionários (backoffice)</td><td>~R$ 7.600</td></tr>
+        <tr><td>Professores (variável por visita)</td><td>~R$ 14.500</td></tr>
+        <tr><td>Manutenção quadras + operacional</td><td>~R$ 4.500</td></tr>
+        <tr><td>Outros fixos (sistema, tarifas, etc.)</td><td>~R$ 13.190</td></tr>
+        <tr class="total-row"><td>TOTAL NORMALIZADO <span style="font-size:7px;font-weight:400;color:#aaa;">Real ago R$80.083 · set R$83.326 · out proj. ~R$69.634</span></td><td>~R$ 78.000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Breakeven + LTV -->
+  <div class="col">
+    <div class="sec-hdr">BREAKEVEN E PROJEÇÃO</div>
+    <table>
+      <thead><tr><th>Cenário</th><th>Alunos</th><th>Resultado</th></tr></thead>
+      <tbody>
+        <tr><td>Ago/26 (fechado)</td><td>269</td><td class="red">−R$ 3.939/mês</td></tr>
+        <tr><td>Set/26 (fechado ✅)</td><td>274</td><td class="green">+R$ 364 ✅ breakeven</td></tr>
+        <tr class="highlight-row" style="background:#FFF9C4;"><td>⚠️ Breakeven c/ Wellhub restrito R$14k</td><td><b>311</b></td><td class="red">faltam 37 matrículas — crítico</td></tr>
+        <tr class="highlight-row"><td>✅ Breakeven c/ Wellhub revertido R$19k</td><td><b>287</b></td><td class="blue">Equilíbrio — faltam 13 matrículas</td></tr>
+        <tr><td>Pós-reinauguração (+30 alunos)</td><td><b>315</b></td><td class="green">~+R$ 7.000/mês est.</td></tr>
+        <tr><td>Meta Jul/28</td><td>385</td><td class="green">+R$ 38.194/mês</td></tr>
+      </tbody>
+    </table>
+
+    <div style="margin-top:8px;">
+      <div class="sec-hdr">LTV E CHURN</div>
+      <table>
+        <tbody>
+          <tr><td>Ticket médio base ativa</td><td><b>R$ 204/mês</b></td></tr>
+          <tr><td>LTV estimado (6 meses permanência)</td><td>~R$ 1.222</td></tr>
+          <tr><td>Churn set/26 (real)</td><td class="green"><b>32 cancelamentos</b> <span style="font-size:8px;">↓ vs 56 ago</span></td></tr>
+          <tr><td>Custo variável por aluno</td><td>R$ 46/mês</td></tr>
+          <tr><td>Wellhub set/26 ⚠️ (restrição 18-19h)</td><td class="red"><b>R$ 14.470</b> <span style="font-size:8px;">−R$4.888 vs ago</span></td></tr>
+          <tr><td>Custo real ago/26 · set/26 real</td><td>R$ 80.083 · R$ 83.326</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- LINHA 3: TRAJETORIA + ACOES -->
+<div class="row">
+  <!-- Trajetoria -->
+  <div class="col">
+    <div class="sec-hdr">TRAJETÓRIA 2 ANOS (Jul/26 – Jul/28)</div>
+    <table>
+      <thead><tr><th>Marco</th><th>Data</th><th>Alunos</th><th>Resultado</th></tr></thead>
+      <tbody>
+        <tr><td>Reajuste 10% base ativa ✅</td><td>Ago/26</td><td>269</td><td class="red">−R$ 3.939 · churn 56 absorvido</td></tr>
+        <tr><td>Set/26 (fechado ✅)</td><td>Set/26</td><td><b>274</b></td><td class="green">+R$ 364 ✅ · churn 32 ✅</td></tr>
+        <tr class="highlight-row" style="background:#FFF9C4;"><td>Hoje 01/10 — se Wellhub revertido</td><td>Out/26</td><td><b>287</b></td><td class="blue">Equilíbrio — faltam 13</td></tr>
+        <tr><td>Reinauguração (+30 alunos)</td><td>A definir</td><td><b>315</b></td><td class="green">~+R$ 7.000/mês est.</td></tr>
+        <tr><td>Dívida quitada</td><td>Mar/27</td><td>~320</td><td class="green">+R$ 15.000+/mês</td></tr>
+        <tr><td>Margem 15%</td><td>Ago/27</td><td>330</td><td class="green">+R$ 23.469</td></tr>
+        <tr><td>Meta expansão</td><td>Jul/28</td><td>385</td><td class="green">+R$ 38.194</td></tr>
+      </tbody>
+    </table>
+    <div class="nota">Base 01/10: 274 alunos · ticket R$204 · Wellhub set R$14.470 (restrição 18-19h — reverter em out/26) · faltam 13 matrículas p/ breakeven (c/ Wellhub revertido)</div>
+  </div>
+
+  <!-- Plano de Acao -->
+  <div class="col">
+    <div class="sec-hdr">PLANO DE AÇÃO PRIORITÁRIO</div>
+
+    <div class="acao-bloco" style="margin-top:4px;">
+      <div class="acao-hdr red-border">OUTUBRO — PRIORIDADES</div>
+      <div class="acao-item">• <b>#1 Decisão Wellhub 18-19h (Gustavo + Mateus):</b> restrição custou R$4.888/mês em set. Analisar ocupação nesses horários — se tiver vaga, reverter = breakeven cai de 311 → 287 alunos</div>
+      <div class="acao-item">• <b>Matrículas: meta +13 líquidos:</b> churn set/26 foi 32 (ótimo ✅). Manter retenção + fechar 13 novas = breakeven em out/26</div>
+      <div class="acao-item">• <b>Reinauguração Nov/26:</b> definir data + responsável + orçamento — sem data ainda ⚠️</div>
+      <div class="acao-item">• <b>CAC tráfego pago:</b> levantar custo por matrícula real. Cruzar tráfego com matrículas geradas</div>
+    </div>
+  </div>
+</div>
+
+<!-- TAXA DE OCUPAÇÃO -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr">TAXA DE OCUPAÇÃO & GRADE — AGO/SET 2026 · MATEUS (COO)</div>
+  <div style="display:flex;gap:8px;margin-top:4px;">
+    <div style="flex:1;padding:14px 12px;background:#fafafa;border:1px dashed #ccc;border-radius:4px;text-align:center;color:#aaa;font-size:9px;">
+      ⏳ <b>Taxa de ocupação ago/26</b> — aguardando dados<br>
+      <span style="font-size:8px;">Preencher: % por faixa horária (manhã / tarde / nobre / noturno) + média geral</span>
+    </div>
+    <div style="flex:1;padding:14px 12px;background:#fafafa;border:1px dashed #ccc;border-radius:4px;text-align:center;color:#aaa;font-size:9px;">
+      ⏳ <b>Inconsistência de grade set/26</b> — aguardando relatório semanal<br>
+      <span style="font-size:8px;">Preencher: turmas com alunos que sumiram da grade vs semana anterior</span>
+    </div>
+  </div>
+</div>
+
+<!-- COMPARATIVO SEMANA A SEMANA -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr">COMPARATIVO SEMANAL — SET/2026</div>
+  <div style="margin-top:4px;padding:14px 12px;background:#fafafa;border:1px dashed #ccc;border-radius:4px;text-align:center;color:#aaa;font-size:9px;">
+    ⏳ Aguardando dados semanais de setembro/2026<br>
+    <span style="font-size:8px;">Preencher com: alunos ativos, bloqueados, cancelamentos, receita recebida, Wellhub, resultado parcial — comparando S1 vs S2 vs S3 vs S4</span>
+  </div>
+</div>
+
+<!-- GRÁFICO DE PERFORMANCE -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr">PERFORMANCE OPERACIONAL — JAN–SET/2026</div>
+  <canvas id="chart" width="700" height="215" style="width:100%;height:auto;display:block;border:1px solid #eee;"></canvas>
+  <div style="display:flex;gap:16px;margin-top:3px;flex-wrap:wrap;">
+    <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:8px;background:#1565C0;"></span> Receita mensal</span>
+    <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:8px;background:#1565C0;"></span> Jul, Ago e Set reais ✅</span>
+    <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:2px;background:#C62828;margin:3px 0;"></span> Custo médio real ~R$78k</span>
+    <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:2px;background:#E65100;margin:3px 0;"></span> Cota R$93.000</span>
+    <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:2px;background:#F5C518;margin:3px 0;"></span> Alunos ativos →</span>
+    <span class="nota">Resultado abaixo de cada mês = Receita − Custo normalizado</span>
+  </div>
+</div>
+
+<script>
+(function() {
+  const canvas = document.getElementById('chart');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+
+  const months   = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set'];
+  const revenue  = [63715, 72336, 82290, 81640, 79664, 79805, 75367, 76143, 83690];
+  const resultado= [-3834, -4000, -4000, -4000, 1844, -4349, -3232, -3939, 364];
+  const alunos   = [250, 264, 281, 273, 259, 238, 238, 269, 274];
+
+  const pad = { top: 28, right: 60, bottom: 52, left: 62 };
+  const cw = W - pad.left - pad.right;
+  const ch = H - pad.top - pad.bottom;
+
+  const yMin = 55000, yMax = 103000;
+  function yR(v) { return pad.top + ch - (v - yMin) / (yMax - yMin) * ch; }
+
+  const aMin = 220, aMax = 300;
+  function yA(v) { return pad.top + ch - (v - aMin) / (aMax - aMin) * ch; }
+
+  const slotW = cw / months.length;
+  const barW  = slotW * 0.54;
+  function xLeft(i)   { return pad.left + i * slotW + (slotW - barW) / 2; }
+  function xCenter(i) { return pad.left + i * slotW + slotW / 2; }
+
+  // ── grid ──────────────────────────────────────────────
+  ctx.strokeStyle = '#f0f0f0';
+  ctx.lineWidth = 0.5;
+  for (let v = 60000; v <= 95000; v += 5000) {
+    const y = yR(v);
+    ctx.beginPath(); ctx.moveTo(pad.left, y); ctx.lineTo(W - pad.right, y); ctx.stroke();
+  }
+
+  // ── custo line ────────────────────────────────────────
+  const yCost = yR(78000);
+  ctx.strokeStyle = '#C62828'; ctx.lineWidth = 1.2; ctx.setLineDash([5, 3]);
+  ctx.beginPath(); ctx.moveTo(pad.left, yCost); ctx.lineTo(W - pad.right, yCost); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#C62828'; ctx.font = 'bold 7px Helvetica'; ctx.textAlign = 'left';
+  ctx.fillText('Custo ~R$78k', W - pad.right + 3, yCost + 3);
+
+  // ── cota line ─────────────────────────────────────────
+  const yCota = yR(93000);
+  ctx.strokeStyle = '#E65100'; ctx.lineWidth = 1.2; ctx.setLineDash([5, 3]);
+  ctx.beginPath(); ctx.moveTo(pad.left, yCota); ctx.lineTo(W - pad.right, yCota); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#E65100'; ctx.font = 'bold 7px Helvetica'; ctx.textAlign = 'left';
+  ctx.fillText('Cota R$93k', W - pad.right + 3, yCota + 3);
+
+  // ── revenue bars ──────────────────────────────────────
+  revenue.forEach((v, i) => {
+    const x = xLeft(i), y = yR(v), h = yR(yMin) - y;
+    const isProj = false;
+    ctx.fillStyle = isProj ? '#BBDEFB' : '#1565C0';
+    ctx.fillRect(x, y, barW, h);
+    if (isProj) {
+      ctx.strokeStyle = '#1565C0'; ctx.lineWidth = 1; ctx.setLineDash([3,2]);
+      ctx.strokeRect(x, y, barW, h); ctx.setLineDash([]);
+    }
+    // label topo da barra
+    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 7.5px Helvetica'; ctx.textAlign = 'center';
+    ctx.fillText('R$' + Math.round(v/1000) + 'k', xCenter(i), y - 4);
+  });
+
+  // ── alunos line ───────────────────────────────────────
+  ctx.strokeStyle = '#F5C518'; ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  alunos.forEach((v, i) => {
+    i === 0 ? ctx.moveTo(xCenter(i), yA(v)) : ctx.lineTo(xCenter(i), yA(v));
+  });
+  ctx.stroke();
+
+  // alunos dots + valores
+  alunos.forEach((v, i) => {
+    const x = xCenter(i), y = yA(v);
+    ctx.fillStyle = '#F5C518'; ctx.beginPath(); ctx.arc(x, y, 3.5, 0, Math.PI*2); ctx.fill();
+    ctx.strokeStyle = '#7B6000'; ctx.lineWidth = 0.8; ctx.stroke();
+    ctx.fillStyle = '#7B6000'; ctx.font = 'bold 7px Helvetica'; ctx.textAlign = 'center';
+    ctx.fillText(v, x, y - 6);
+  });
+
+  // ── x axis ────────────────────────────────────────────
+  ctx.strokeStyle = '#ccc'; ctx.lineWidth = 0.5;
+  ctx.beginPath(); ctx.moveTo(pad.left, yR(yMin)); ctx.lineTo(W - pad.right, yR(yMin)); ctx.stroke();
+
+  months.forEach((m, i) => {
+    const cx = xCenter(i);
+    // mês
+    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 8px Helvetica'; ctx.textAlign = 'center';
+    ctx.fillText(m, cx, H - pad.bottom + 11);
+    // resultado
+    const res = resultado[i];
+    ctx.fillStyle = res >= 0 ? '#2E7D32' : '#C62828';
+    ctx.font = '7px Helvetica';
+    ctx.fillText((res >= 0 ? '+' : '') + 'R$' + (res/1000).toFixed(1) + 'k', cx, H - pad.bottom + 22);
+    // nenhum projetado, todos fechados
+  });
+
+  // ── left y axis ───────────────────────────────────────
+  ctx.strokeStyle = '#ccc'; ctx.lineWidth = 0.5;
+  ctx.beginPath(); ctx.moveTo(pad.left, pad.top); ctx.lineTo(pad.left, yR(yMin)); ctx.stroke();
+  ctx.fillStyle = '#888'; ctx.font = '7px Helvetica'; ctx.textAlign = 'right';
+  for (let v = 60000; v <= 95000; v += 5000) {
+    ctx.fillText('R$' + v/1000 + 'k', pad.left - 4, yR(v) + 3);
+  }
+
+  // ── right y axis (alunos) ─────────────────────────────
+  ctx.strokeStyle = '#ccc'; ctx.lineWidth = 0.5;
+  ctx.beginPath(); ctx.moveTo(W - pad.right, pad.top); ctx.lineTo(W - pad.right, yR(yMin)); ctx.stroke();
+  ctx.fillStyle = '#7B6000'; ctx.font = '7px Helvetica'; ctx.textAlign = 'left';
+  [230, 250, 270, 290].forEach(v => {
+    ctx.fillText(v, W - pad.right + 4, yA(v) + 3);
+  });
+  ctx.fillStyle = '#7B6000'; ctx.font = 'bold 7px Helvetica';
+  ctx.fillText('Alunos', W - pad.right + 4, pad.top + 8);
+})();
+</script>
+
+<!-- CONTEÚDO DIGITAL -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr">MARKETING — CONTEÚDO DIGITAL & VENDAS</div>
+  <div style="display:flex;gap:8px;margin-top:4px;">
+    <div style="flex:1;background:#E3F2FD;border-left:3px solid #1565C0;padding:6px 8px;">
+      <div style="font-size:8px;font-weight:700;color:#1565C0;letter-spacing:.03em;margin-bottom:3px;">CRUZAMENTO MARKETING → VENDAS</div>
+      <table style="font-size:8px;">
+        <tr><td>Investimento tráfego pago</td><td style="text-align:right;color:#aaa;">⏳ aguardando</td></tr>
+        <tr><td>Matrículas via tráfego</td><td style="text-align:right;color:#aaa;">⏳ aguardando</td></tr>
+        <tr><td>CAC real agosto</td><td style="text-align:right;color:#aaa;">⏳ aguardando</td></tr>
+        <tr><td>Taxa de conversão</td><td style="text-align:right;color:#aaa;">⏳ aguardando</td></tr>
+        <tr><td>Matrículas orgânicas (conteúdo)</td><td style="text-align:right;color:#aaa;">⏳ aguardando</td></tr>
+      </table>
+    </div>
+    <div style="flex:1;background:#F3E5F5;border-left:3px solid #7B1FA2;padding:6px 8px;">
+      <div style="font-size:8px;font-weight:700;color:#7B1FA2;letter-spacing:.03em;margin-bottom:3px;">OCUPAÇÃO & GRADE — SET/26</div>
+      <div style="padding:10px 0;text-align:center;color:#aaa;font-size:8px;">
+        ⏳ Aguardando dados de ocupação<br>
+        <span style="font-size:7.5px;">% médio por horário · inconsistências · horários com baixa demanda</span>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:4px;padding:4px 8px;background:#FFF8E1;border-left:3px solid #F5C518;font-size:8px;color:#7B6000;">
+    <b>Meta:</b> fechar CAC real de ago/26 e cruzar com matrículas por canal (tráfego pago vs orgânico/conteúdo) → definir verba set/26. Período defensivo: set–dez = foco retenção, não escala de aquisição.
+  </div>
+</div>
+
+<!-- PENDÊNCIAS EM ABERTO -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr">PENDÊNCIAS EM ABERTO — OUT/2026</div>
+  <table style="margin-top:4px;">
+    <thead><tr><th>Responsável</th><th>Tarefa</th><th>Origem</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td><b>Gustavo + Mateus</b></td><td>Analisar ocupação 18-19h e decidir sobre acesso Wellhub nesses horários</td><td>01/10</td><td><span class="badge badge-yellow">🔄 Em análise — impacto R$4.888/mês</span></td></tr>
+      <tr><td><b>Mateus</b></td><td>Definir data da reinauguração</td><td>27/07</td><td><span class="badge badge-gray">⚠️ Sem data — prioridade out/26</span></td></tr>
+      <tr><td><b>Gustavo</b></td><td>CAC real — custo por matrícula via tráfego pago</td><td>Set/26</td><td><span class="badge badge-yellow">🔄 Em apuração</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- PROJEÇÃO OUTUBRO -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr" style="background:#2E7D32;">PROJEÇÃO OUTUBRO/2026</div>
+  <div style="display:flex;gap:8px;margin-top:4px;">
+    <div style="flex:1;background:#E8F5E9;border-left:3px solid #2E7D32;padding:6px 8px;">
+      <div style="font-size:8px;font-weight:700;color:#1B5E20;margin-bottom:4px;">FINANCEIRO (c/ Wellhub revertido)</div>
+      <table style="font-size:8px;">
+        <tr><td>Alunos início out/26</td><td style="text-align:right;font-weight:700;">274</td></tr>
+        <tr><td>Meta matrículas líquidas</td><td style="text-align:right;color:#2E7D32;">+13</td></tr>
+        <tr><td>Alunos estimados fim out/26</td><td style="text-align:right;font-weight:700;">~287</td></tr>
+        <tr><td style="border-top:1px solid #ccc;padding-top:3px;">Receita projetada mensalistas</td><td style="text-align:right;border-top:1px solid #ccc;padding-top:3px;">R$ 55.920</td></tr>
+        <tr><td>Wellhub out/26 (reverted ~R$19k)</td><td style="text-align:right;color:#1565C0;font-weight:700;">~R$ 19.000</td></tr>
+        <tr><td>Total entradas estimadas</td><td style="text-align:right;font-weight:700;">~R$ 74.920</td></tr>
+        <tr><td>Total saídas (base) <span style="font-size:7px;color:#aaa;">+ prof. variável TBD</span></td><td style="text-align:right;color:#C62828;">R$ 69.634</td></tr>
+        <tr style="font-weight:700;"><td>Resultado estimado</td><td style="text-align:right;color:#2E7D32;">~+R$ 5.000</td></tr>
+      </table>
+    </div>
+    <div style="flex:1;background:#FFF8E1;border-left:3px solid #F5C518;padding:6px 8px;">
+      <div style="font-size:8px;font-weight:700;color:#7B6000;margin-bottom:4px;">CENÁRIO RISCOS</div>
+      <table style="font-size:8px;">
+        <tr><td>Se Wellhub NÃO revertido</td><td style="text-align:right;color:#C62828;">−R$ 4.500 est.</td></tr>
+        <tr><td>Se Wellhub revertido (~R$19k)</td><td style="text-align:right;color:#2E7D32;">+R$ 5.000 est.</td></tr>
+        <tr><td>Ganho de reverter restrição</td><td style="text-align:right;font-weight:700;color:#1565C0;">~R$ 4.888/mês</td></tr>
+        <tr><td>Breakeven c/ restrição (alunos)</td><td style="text-align:right;color:#C62828;">311 (faltam 37)</td></tr>
+        <tr><td>Breakeven sem restrição (alunos)</td><td style="text-align:right;color:#2E7D32;">287 (faltam 13)</td></tr>
+      </table>
+      <div style="margin-top:5px;font-size:8px;color:#7B6000;">⚠️ Reverter acesso Wellhub 18-19h é a ação com maior impacto financeiro imediato de outubro.</div>
+    </div>
+    <div style="flex:1;background:#E3F2FD;border-left:3px solid #1565C0;padding:6px 8px;">
+      <div style="font-size:8px;font-weight:700;color:#1565C0;margin-bottom:4px;">CUSTOS OUTUBRO (base)</div>
+      <table style="font-size:8px;">
+        <tr><td>Contas a pagar base</td><td style="text-align:right;">R$ 68.554</td></tr>
+        <tr><td>Bolas Luna (margem segurança)</td><td style="text-align:right;">R$ 1.080</td></tr>
+        <tr><td>Prof. variável</td><td style="text-align:right;color:#aaa;">⏳ Bene atualizar</td></tr>
+        <tr><td><b>Total mínimo</b></td><td style="text-align:right;font-weight:700;">R$ 69.634</td></tr>
+      </table>
+      <div style="margin-top:5px;font-size:8px;color:#1565C0;">R$14k mais baixo que set/26 — sem Daniel Plaenge (R$1.730) e sem cartão 3189 (R$4.260). Real depende do variável dos professores.</div>
+    </div>
+  </div>
+  <div style="margin-top:4px;padding:4px 8px;background:#f5f5f5;font-size:8px;color:#555;border-radius:2px;">
+    📍 <b>Decisão chave out/26:</b> reverter restrição Wellhub 18-19h = +R$4.888/mês de receita imediata + reduz alunos necessários para breakeven de 311 → 287.
+  </div>
+</div>
+
+<!-- ESTRATÉGIA OUTUBRO -->
+<div style="margin-bottom:10px;">
+  <div class="sec-hdr" style="background:#1565C0;">ESTRATÉGIA OUTUBRO 2026 — DUAS CAMADAS</div>
+  <div style="padding:5px 0 4px;">
+    <div class="row" style="gap:8px;">
+      <div class="col">
+        <div style="background:#E3F2FD;border-left:3px solid #1565C0;padding:5px 8px;margin-bottom:6px;">
+          <div style="font-size:8px;font-weight:700;color:#1565C0;letter-spacing:0.03em;margin-bottom:3px;">CAMADA 1 — EXECUÇÃO (time responsável)</div>
+          <table style="font-size:8px;">
+            <thead><tr><th>Iniciativa</th><th>Responsável</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><b>Reverter Wellhub 18-19h</b> — restrição custou R$4.888/mês em set/26. Reverter libera breakeven c/ 287 alunos</td><td>Gustavo</td><td>🚨 Urgente</td></tr>
+          <tr><td><b>Retenção</b> — churn set/26 foi 32 (ótimo). Manter ritmo + 13 novas = breakeven out/26</td><td>Mateus</td><td>✅ Melhorando</td></tr>
+              <tr style="background:#E8F5E9;"><td><b>Regra de desconto vigente:</b> 10% OFF Pix — legado só anual; tabela 2026 mensal e anual</td><td>Time comercial</td><td>✅ Ativo</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col">
+        <div style="background:#F3E5F5;border-left:3px solid #7B1FA2;padding:5px 8px;">
+          <div style="font-size:8px;font-weight:700;color:#7B1FA2;letter-spacing:0.03em;margin-bottom:3px;">CAMADA 2 — ESTRATÉGIA EM CONSTRUÇÃO (Gustavo lidera)</div>
+          <table style="font-size:8px;">
+            <thead><tr><th>Iniciativa</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><b>Founder-led Growth</b> — conteúdo no DNA da empresa, 3 sócios como rostos. Narrativa expansão nacional.</td><td>Em andamento ✅</td></tr>
+              <tr><td><b>CAC real + taxa de conversão</b> — cruzar tráfego pago com matrículas geradas</td><td>⚠️ Levantar set/26</td></tr>
+              <tr><td><b>Reinauguração Out/26</b> — definir data + orçamento + responsável</td><td>⚠️ Sem data</td></tr>
+              <tr><td><b>Ecossistema de parcerias</b> — benefício / indicar e ganhar / patrocínio</td><td>Mapeando</td></tr>
+            </tbody>
+          </table>
+          <div style="margin-top:4px;font-size:7px;color:#666;font-style:italic;">Out–dez = período defensivo: foco em retenção + 13 matrículas líquidas para breakeven.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  Point 43 — FOCCOS SERVIÇOS FITNESS LTDA &nbsp;|&nbsp; CNPJ 55.494.064/0001-88 &nbsp;|&nbsp;
+  Atualizado em 01/10/2026 — fechamento setembro ✅ resultado +R$364 ✅ 274 alunos ✅ churn 32 ✅ &nbsp;|&nbsp; Fonte: Tecnofit (contas a receber recebido set + contas a pagar vl_pago + cancelados) + Extratos Stone/Vindi/Santander
+</div>
+
+</body>
+</html>
