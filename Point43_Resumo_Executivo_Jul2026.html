@@ -95,16 +95,16 @@
         <div class="kpi-val black">254 <span class="kpi-sub">−12 vs out</span></div>
       </div>
       <div class="kpi-cell">
-        <div class="kpi-label">Receita (recebido)</div>
-        <div class="kpi-val green">R$ 66.074</div>
+        <div class="kpi-label">Receita (competência)</div>
+        <div class="kpi-val black">R$ 67.862</div>
       </div>
       <div class="kpi-cell">
         <div class="kpi-label">Cancelamentos</div>
         <div class="kpi-val red">60 <span class="kpi-sub">churn 24% · 78 Wellhub excl.</span></div>
       </div>
       <div class="kpi-cell">
-        <div class="kpi-label">Custo total (pago)</div>
-        <div class="kpi-val black">R$ 52.019</div>
+        <div class="kpi-label">Custo total (competência)</div>
+        <div class="kpi-val red">R$ 79.894</div>
       </div>
       <div class="kpi-cell">
         <div class="kpi-label">Novos alunos</div>
@@ -116,7 +116,7 @@
       </div>
       <div class="kpi-cell last-pair">
         <div class="kpi-label">Resultado</div>
-        <div class="kpi-val green">+R$ 14.055 ✅</div>
+        <div class="kpi-val red">−R$ 12.032 ❌</div>
       </div>
       <div class="kpi-cell last-pair">
         <div class="kpi-label">Wellhub nov/26</div>
@@ -143,7 +143,7 @@
         <tr><td>Agosto ✅</td><td>R$ 76.143</td><td>R$ 80.083</td><td class="red">−R$ 3.939</td><td>269</td><td>56</td><td>—</td></tr>
         <tr><td>Setembro ✅</td><td>R$ 83.690</td><td>R$ 83.326</td><td class="green">+R$ 364</td><td>274</td><td>32</td><td>R$ 204</td></tr>
         <tr><td>Outubro ✅</td><td>R$ 69.456</td><td>R$ 81.156</td><td class="red">−R$ 11.700 ❌</td><td>266</td><td>52</td><td>R$ 198</td></tr>
-        <tr style="background:#E8F5E9;font-weight:700;"><td>Novembro ✅</td><td>R$ 66.074</td><td>R$ 52.019</td><td class="green">+R$ 14.055 ✅</td><td>254</td><td>60</td><td>R$ 195</td></tr>
+        <tr style="background:#FFEBEE;font-weight:700;"><td>Novembro ✅</td><td>R$ 67.862</td><td>R$ 79.894</td><td class="red">−R$ 12.032 ❌</td><td>254</td><td>60</td><td>R$ 195</td></tr>
       </tbody>
     </table>
     <div class="nota">* Pró-labore diferido. Real normalizado: ~−R$ 4.000/mês. Cancelados e ticket: tracking sistemático a partir de ago/26.</div>
@@ -171,8 +171,8 @@
   const W = canvas.width, H = canvas.height;
 
   const months  = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov'];
-  const revenue = [63715, 72336, 82290, 81640, 79664, 79805, 75367, 76143, 83690, 69456, 66074];
-  const result  = [-3834, -4000, -4000, -4000, 1844, -4349, -3232, -3939, 364, -11700, 14055];
+  const revenue = [63715, 72336, 82290, 81640, 79664, 79805, 75367, 76143, 83690, 69456, 67862];
+  const result  = [-3834, -4000, -4000, -4000, 1844, -4349, -3232, -3939, 364, -11700, -12032];
   const alunos  = [250, 264, 281, 273, 259, 238, 238, 269, 274, 266, 254];
 
   const pad = { top: 28, right: 60, bottom: 52, left: 62 };
@@ -270,7 +270,7 @@
 
 <div class="footer">
   Point 43 — FOCCOS SERVIÇOS FITNESS LTDA &nbsp;|&nbsp; CNPJ 55.494.064/0001-88 &nbsp;|&nbsp;
-  Atualizado em 03/12/2026 — novembro ✅ resultado +R$14.055 · 254 alunos · cancelados 60 · novos 45 · ticket R$195 &nbsp;|&nbsp; Fonte: Tecnofit (Fluxo de Caixa + Relatórios)
+  Atualizado em 04/12/2026 — novembro ✅ resultado −R$12.032 · 254 alunos · cancelados 60 · novos 45 · ticket R$195 &nbsp;|&nbsp; Fonte: Tecnofit (regime de competência)
 </div>
 
 </body>
