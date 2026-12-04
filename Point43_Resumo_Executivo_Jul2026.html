@@ -212,7 +212,7 @@
 <!-- GRÁFICO -->
 <div style="margin-bottom:10px;">
   <div class="sec-hdr">PERFORMANCE OPERACIONAL — JAN–NOV/2026</div>
-  <canvas id="chart" width="700" height="210" style="width:100%;height:auto;display:block;border:1px solid #eee;"></canvas>
+  <canvas id="chart" style="width:100%;height:auto;display:block;border:1px solid #eee;"></canvas>
   <div style="display:flex;gap:16px;margin-top:3px;flex-wrap:wrap;">
     <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:8px;background:#1565C0;"></span> Receita mensal</span>
     <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:2px;background:#C62828;margin:3px 0;"></span> Custo médio ~R$78k</span>
@@ -225,8 +225,14 @@
 <script>
 (function() {
   const canvas = document.getElementById('chart');
+  const dpr = window.devicePixelRatio || 1;
+  const W = 700, H = 210;
+  canvas.width  = W * dpr;
+  canvas.height = H * dpr;
+  canvas.style.width  = W + 'px';
+  canvas.style.height = H + 'px';
   const ctx = canvas.getContext('2d');
-  const W = canvas.width, H = canvas.height;
+  ctx.scale(dpr, dpr);
 
   const months  = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov'];
   const revenue = [63715, 72336, 82290, 81640, 79664, 79805, 75367, 76143, 83690, 69456, 67862];
