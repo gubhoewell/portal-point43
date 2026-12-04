@@ -178,7 +178,6 @@
     <table>
       <tbody>
         <tr><td style="font-weight:700;width:55%">Cancelamentos (nov/26)</td><td style="text-align:right"><b class="red">60</b></td></tr>
-        <tr><td>Wellhub excluídos</td><td style="text-align:right"><b>78</b></td></tr>
         <tr><td>Novos alunos</td><td style="text-align:right"><b class="green">45</b></td></tr>
         <tr><td>Saldo líquido (novos − cancel.)</td><td style="text-align:right;color:#C62828"><b>−15</b></td></tr>
         <tr><td>Churn % (60 ÷ 266 alunos início)</td><td style="text-align:right;color:#C62828"><b>22,6%</b></td></tr>
@@ -212,7 +211,7 @@
 <!-- GRÁFICO -->
 <div style="margin-bottom:10px;">
   <div class="sec-hdr">PERFORMANCE OPERACIONAL — JAN–NOV/2026</div>
-  <canvas id="chart" style="width:100%;height:auto;display:block;border:1px solid #eee;"></canvas>
+  <canvas id="chart" style="width:100%;display:block;border:1px solid #eee;"></canvas>
   <div style="display:flex;gap:16px;margin-top:3px;flex-wrap:wrap;">
     <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:8px;background:#1565C0;"></span> Receita mensal</span>
     <span class="nota" style="display:flex;align-items:center;gap:4px;"><span style="display:inline-block;width:12px;height:2px;background:#C62828;margin:3px 0;"></span> Custo médio ~R$78k</span>
@@ -226,10 +225,9 @@
 (function() {
   const canvas = document.getElementById('chart');
   const dpr = window.devicePixelRatio || 1;
-  const W = 700, H = 210;
+  const W = 900, H = 300;
   canvas.width  = W * dpr;
   canvas.height = H * dpr;
-  canvas.style.width  = W + 'px';
   canvas.style.height = H + 'px';
   const ctx = canvas.getContext('2d');
   ctx.scale(dpr, dpr);
@@ -239,7 +237,7 @@
   const result  = [-3834, -4000, -4000, -4000, 1844, -4349, -3232, -3939, 364, -11700, -12032];
   const alunos  = [250, 264, 281, 273, 259, 238, 238, 269, 274, 266, 254];
 
-  const pad = { top: 28, right: 60, bottom: 52, left: 62 };
+  const pad = { top: 36, right: 72, bottom: 60, left: 72 };
   const cw = W - pad.left - pad.right;
   const ch = H - pad.top - pad.bottom;
 
@@ -266,24 +264,24 @@
   ctx.strokeStyle = '#C62828'; ctx.lineWidth = 1.2; ctx.setLineDash([5, 3]);
   ctx.beginPath(); ctx.moveTo(pad.left, yCost); ctx.lineTo(W - pad.right, yCost); ctx.stroke();
   ctx.setLineDash([]);
-  ctx.fillStyle = '#C62828'; ctx.font = 'bold 7px Helvetica'; ctx.textAlign = 'left';
-  ctx.fillText('~R$78k', W - pad.right + 3, yCost + 3);
+  ctx.fillStyle = '#C62828'; ctx.font = 'bold 10px Helvetica'; ctx.textAlign = 'left';
+  ctx.fillText('~R$78k', W - pad.right + 3, yCost + 4);
 
   // cota line
   const yCota = yR(93000);
   ctx.strokeStyle = '#E65100'; ctx.lineWidth = 1.2; ctx.setLineDash([5, 3]);
   ctx.beginPath(); ctx.moveTo(pad.left, yCota); ctx.lineTo(W - pad.right, yCota); ctx.stroke();
   ctx.setLineDash([]);
-  ctx.fillStyle = '#E65100'; ctx.font = 'bold 7px Helvetica'; ctx.textAlign = 'left';
-  ctx.fillText('R$93k', W - pad.right + 3, yCota + 3);
+  ctx.fillStyle = '#E65100'; ctx.font = 'bold 10px Helvetica'; ctx.textAlign = 'left';
+  ctx.fillText('R$93k', W - pad.right + 3, yCota + 4);
 
   // barras receita
   revenue.forEach((v, i) => {
     const x = xLeft(i), y = yR(v), h = yR(yMin) - y;
     ctx.fillStyle = '#1565C0';
     ctx.fillRect(x, y, barW, h);
-    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 7.5px Helvetica'; ctx.textAlign = 'center';
-    ctx.fillText('R$' + Math.round(v / 1000) + 'k', xCenter(i), y - 4);
+    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 10px Helvetica'; ctx.textAlign = 'center';
+    ctx.fillText('R$' + Math.round(v / 1000) + 'k', xCenter(i), y - 5);
   });
 
   // alunos linha
@@ -296,8 +294,8 @@
     const x = xCenter(i), y = yA(v);
     ctx.fillStyle = '#F5C518'; ctx.beginPath(); ctx.arc(x, y, 3.5, 0, Math.PI * 2); ctx.fill();
     ctx.strokeStyle = '#7B6000'; ctx.lineWidth = 0.8; ctx.stroke();
-    ctx.fillStyle = '#7B6000'; ctx.font = 'bold 7px Helvetica'; ctx.textAlign = 'center';
-    ctx.fillText(v, x, y - 6);
+    ctx.fillStyle = '#7B6000'; ctx.font = 'bold 9px Helvetica'; ctx.textAlign = 'center';
+    ctx.fillText(v, x, y - 7);
   });
 
   // eixo x
@@ -306,29 +304,29 @@
 
   months.forEach((m, i) => {
     const cx = xCenter(i);
-    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 8px Helvetica'; ctx.textAlign = 'center';
-    ctx.fillText(m, cx, H - pad.bottom + 11);
+    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 10px Helvetica'; ctx.textAlign = 'center';
+    ctx.fillText(m, cx, H - pad.bottom + 14);
     const res = result[i];
     ctx.fillStyle = res >= 0 ? '#2E7D32' : '#C62828';
-    ctx.font = '7px Helvetica';
-    ctx.fillText((res >= 0 ? '+' : '') + 'R$' + (res / 1000).toFixed(1) + 'k', cx, H - pad.bottom + 22);
+    ctx.font = '9px Helvetica';
+    ctx.fillText((res >= 0 ? '+' : '') + 'R$' + (res / 1000).toFixed(1) + 'k', cx, H - pad.bottom + 27);
   });
 
   // eixo y esquerdo
   ctx.strokeStyle = '#ccc'; ctx.lineWidth = 0.5;
   ctx.beginPath(); ctx.moveTo(pad.left, pad.top); ctx.lineTo(pad.left, yR(yMin)); ctx.stroke();
-  ctx.fillStyle = '#888'; ctx.font = '7px Helvetica'; ctx.textAlign = 'right';
+  ctx.fillStyle = '#888'; ctx.font = '9px Helvetica'; ctx.textAlign = 'right';
   for (let v = 60000; v <= 95000; v += 5000) {
-    ctx.fillText('R$' + v / 1000 + 'k', pad.left - 4, yR(v) + 3);
+    ctx.fillText('R$' + v / 1000 + 'k', pad.left - 5, yR(v) + 3);
   }
 
   // eixo y direito (alunos)
   ctx.strokeStyle = '#ccc'; ctx.lineWidth = 0.5;
   ctx.beginPath(); ctx.moveTo(W - pad.right, pad.top); ctx.lineTo(W - pad.right, yR(yMin)); ctx.stroke();
-  ctx.fillStyle = '#7B6000'; ctx.font = '7px Helvetica'; ctx.textAlign = 'left';
-  [230, 250, 270, 290].forEach(v => { ctx.fillText(v, W - pad.right + 4, yA(v) + 3); });
-  ctx.font = 'bold 7px Helvetica';
-  ctx.fillText('Alunos', W - pad.right + 4, pad.top + 8);
+  ctx.fillStyle = '#7B6000'; ctx.font = '9px Helvetica'; ctx.textAlign = 'left';
+  [230, 250, 270, 290].forEach(v => { ctx.fillText(v, W - pad.right + 5, yA(v) + 3); });
+  ctx.font = 'bold 9px Helvetica';
+  ctx.fillText('Alunos', W - pad.right + 5, pad.top + 10);
 })();
 </script>
 
